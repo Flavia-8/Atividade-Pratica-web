@@ -1,0 +1,56 @@
+body{
+  background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 50%, #e1f5fe 100%);
+  min-height: 100vh;
+  color: #4a148c;
+}
+
+.cabecalho{
+  background: linear-gradient(90deg, #ad1457 0%, 6a1b9a 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(106, 27, 154, 0.25);
+}
+.cabecalho .nav-link{
+  color: #fce4ec !important;
+  font-weight: 500;
+  border-radius: 20px;
+  padding: 6px 16px;
+  transition: all 0.3s ease;
+}
+
+.cabecalho .nav-link:hover,
+.cabecalho .nav-link.active{
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff !important;
+}
+
+.cartao-perfil{
+  border: 2px solid #f48fb1 !important;
+  border-radius: 16px !important;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.imagem-odette{
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.botao-encantado{
+  background: linear-gradient(90deg, #ec407a, #ab47bc) !important;
+  border: none;
+  border-radius: 25px !important;
+  padding: 10ox 24px !important;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(236, 64, 122, 0.3);
+}
+
+.botao-encantado:hover{
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+.rodape{
+  background-color: #4a148c;
+  color: #f8bbd0;
+}
