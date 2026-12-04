@@ -1,6 +1,6 @@
 # React + Vite
 
-Este modelo oferece uma configuração mínima para utilizar o React no Vite, com HMR e algumas regras do ESLint.
+Esse modelo oferece uma configuração mínima para utilizar o React no Vite, com HMR e algumas regras do ESLint.
 
 Atualmente, dois plugins oficiais disponíveis:
 
